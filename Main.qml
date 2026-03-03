@@ -1,6 +1,6 @@
 /*   Modified SDDM Chili theme Based on original work of Marian
       > https://github.com/MarianArlt/sddm-chili
-     and fork, fixing the theme to work in QT6
+     and fork, fixing the theme to work with QT6
       > https://github.com/sphaugh/sddm-chili
      Tweaked to better line up with my simple lock screen"
 
