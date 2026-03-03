@@ -36,6 +36,7 @@ FocusScope {
         smooth: true
     }
 
+
     GaussianBlur {
         id: backgroundBlur
 
